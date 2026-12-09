@@ -1,0 +1,8 @@
+nama buah = "mangga"
+qty = 2
+total = 10,000
+-
+nama buah = "apel"
+qty = 3
+total = 9,000
+-
